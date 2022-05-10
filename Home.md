@@ -1,16 +1,17 @@
-Welcome to the the-park wiki!
-1.Formulación de la situación problema. new page
-2.Análisis, delimitación de la situación problema.new page
-3.Recopilar y analizar información. new page
-4.Plantear posibles soluciones y elegir la mas adecuada. new page
-5.Planificar el diseño y construcción de la soluciòn.new page
-   Diseño bidimensional, diseño 3d
+                                                         THE PARK
 
-Evaluar la solución adecuada.new page
-Sólo crear.
+                                                  INTEGRANTES DEL GRUPO
+                                                  Astrid Johana Álvarez
+                                                  Abril Babilonia Mendoza
+                                                    Diana Sofia Calvo 
+                                                      Darcy Patiño  
 
-Elaboración de informes y documentos.new page
-Sólo crear.
+                                       INSTITUCION EDUCATIVA FE Y ALEGRIA AURES
 
-Dar a conocer el proceso seguido y los resultados obtenidos.new page
-Sólo crear.
+                                                       GRADO:8.2
+
+                                                TRABAJO DE: tecnología
+
+                                                        AÑO:2022
+             
+                                                DOCENTE: Juan Carlos Pérez
