@@ -7,3 +7,4 @@ E.Herramientas:Astrid Johana Alvarez,Abril babilonia,Diana Sofia calvo,Darcy Pat
 Documentadora:Astrid Johana Alvarez,Darcy Patiño.
 Ensambladora:Astrid Johana Alvarez,Abril babilonia,Diana Sofia calvo,Darcy Patiño.
 Presentadora:Astrid Johana Alvarez,Abril babilonia,Diana Sofia calvo,Darcy Patiño.
+
