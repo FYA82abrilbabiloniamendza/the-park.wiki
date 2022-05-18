@@ -1,4 +1,4 @@
-# LAVORES DE LAS INTEGRANTES DEL GRUPO:
+# LABORES  DE LAS INTEGRANTES DEL GRUPO:
 
 Coordinadora:Abril Babilonia.
 Diseñadora:Diana Sofia Calvo.
