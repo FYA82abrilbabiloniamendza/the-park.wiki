@@ -1,4 +1,4 @@
-# FORMACION DE SITUACION DEL PROBLEMA:
+#FORMULACION DE SITUACION DEL PROBLEMA:
 El parque de la institución educativa Fe y Alegría Aures
 Esta construido para el uso de los niños , para que desarrollen su creatividad , para mejorar sus relaciones sociales , para que se diviertan , también para mejorar su destreza Corporán  ETC .
 
